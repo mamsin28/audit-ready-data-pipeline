@@ -1,0 +1,4 @@
+log_id,user_id,action,action_date
+1,4,CREATE_USER,2026-01-02
+2,4,CHANGE_ROLE,2026-01-03
+3,1,EXPORT_REPORT,2026-01-04

@@ -1,0 +1,5 @@
+﻿user_id,user_name,department,role,is_active
+1,Ahmed,Finance,Requester,TRUE
+2,Sara,Finance,Approver,TRUE
+3,Omar,Procuremen,Approver,TRUE
+4,Lina,IT,Admin,TRUE
